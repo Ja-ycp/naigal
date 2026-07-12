@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layer 4 vs. Layer 7 Load Balancing</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f6;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+        }
+        h1 { color: #2c3e50; }
+        h2 { color: #2980b9; border-left: 5px solid #2980b9; padding-left: 10px; margin-top: 30px; }
+        .slide {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        ul { margin-top: 10px; }
+        li { margin-bottom: 5px; }
+        .highlight { font-weight: bold; color: #e67e22; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Layer 4 vs. Layer 7 Load Balancing</h1>
+    <p>Comparing Transport-Layer Routing with Reverse Proxies</p>
+</header>
+
+<div class="slide">
+    <h2>What is Load Balancing?</h2>
+    <p>Load balancing distributes incoming network traffic across multiple servers. It improves:</p>
+    <ul>
+        <li>Performance</li>
+        <li>Availability</li>
+        <li>Reliability</li>
+        <li>Scalability</li>
+    </ul>
+    <p><span class="highlight">Goal:</span> Prevents servers from becoming overloaded.</p>
+</div>
+
+<div class="slide">
+    <h2>What is Layer 4 Load Balancing?</h2>
+    <p><strong>(Transport Layer)</strong></p>
+    <ul>
+        <li>Works at the Transport Layer of the OSI Model.</li>
+        <li>It makes routing decisions based on:
+            <ul>
+                <li>Source IP Address</li>
+                <li>Destination IP Address</li>
+                <li>TCP/UDP Port Numbers</li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+<div class="slide">
+    <h2>What is Layer 7 Load Balancing?</h2>
+    <p><strong>(Application Layer)</strong></p>
+    <ul>
+        <li>Works at the Application Layer of the OSI Model.</li>
+        <li>It understands application protocols such as:
+            <ul>
+                <li>HTTP</li>
+                <li>HTTPS</li>
+                <li>WebSocket</li>
+            </ul>
+        </li>
+    </ul>
+</div>
+
+<div class="slide">
+    <h2>Reverse Proxy</h2>
+    <p>A Reverse Proxy is a server that sits between clients and backend servers.</p>
+    <ul>
+        <li>Receives client requests.</li>
+        <li>Forwards traffic to the correct server.</li>
+        <li>Improves security and performance.</li>
+    </ul>
+    <p><strong>Examples:</strong> Nginx, HAProxy, Traefik.</p>
+</div>
+
+</body>
+</html>
